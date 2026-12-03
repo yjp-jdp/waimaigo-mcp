@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 密钥与凭证：绝对不要提交
+sm2.txt
+sm2.json
+sm2.key
+token.json
+.env
+
+.DS_Store
+Thumbs.db
